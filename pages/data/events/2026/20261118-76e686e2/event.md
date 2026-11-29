@@ -3,10 +3,10 @@ id: 20261118-76e686e2
 template: trenink
 type: T
 title: '1. TDD zima 2027'
-start: '2026-12-02'
-end: '2026-12-02'
+start: '2026-12-09'
+end: '2026-12-09'
 place: Brno
-meetTime: '16:30'
+meetTime: '17:00'
 meetPlace: ''
 link: ''
 eventTypeDescription: ''
@@ -32,4 +32,4 @@ gps: '49.21072, 16.66329'
 Typ a podrobnosti k tréninku doplním.
 
 Rozklus - pořádná rozcvička + abeceda + trénink cca 45 minut - výklus.
-* **sraz**: 16:30
+* **sraz**: 17:00
