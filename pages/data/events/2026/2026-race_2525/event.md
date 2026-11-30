@@ -21,5 +21,23 @@ date: '2026-10-19'
 import:
     type: members
     time: 1792399204
+meetTime: ''
+meetPlace: 'ZŠ náměstí Svornosti'
+eventTypeDescription: 'D, H, HDD, ZV'
+startTime: '13:00'
+map: Žabaři
+terrain: ''
+transport: ''
+accomodation: ''
+food: ''
+leader: ''
+note: ''
+return: ''
+price: ''
+program: ''
+thingsToTake: ''
+signups: ''
+gps: '49.21535, 16.58046'
 ---
 
+* **sraz**: ZŠ náměstí Svornosti
