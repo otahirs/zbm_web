@@ -16,6 +16,23 @@ import:
     time: 1792152605
 transport: 'auty dle přihláškového systému'
 leader: 'Jan Zháňal'
+meetTime: '16:30'
+meetPlace: 'Kr. Pole, nádraží'
+link: ''
+eventTypeDescription: ''
+startTime: 'hromadný, pro green intervalový'
+map: ''
+terrain: ''
+accomodation: ''
+food: ''
+note: ''
+return: ''
+price: ''
+program: ''
+thingsToTake: ''
+signups: ''
+gps: '49.49472, 16.68045'
 ---
 
+* **sraz**: 16:30 Kr. Pole, nádraží
 * **doprava**: auty dle přihláškového systému
