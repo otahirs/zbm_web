@@ -38,6 +38,7 @@ program: ''
 thingsToTake: ''
 signups: ''
 gps: '49.21535, 16.58046'
+hasStartlist: true
 ---
 
 * **sraz**: ZŠ náměstí Svornosti
