@@ -19,7 +19,8 @@ process:
  <li><a href="#zavody">Přihlašování na závody</a></li>
  <li><a href="#vedouci">Vedoucí na závodech</a></li>
  <li><a href="#fotky">Fotky</a></li>
- <li><a href="#zabiny">Emailová a Facebooková skupina</a></li>
+ <li><a href="#zabiny">Discord a emailové skupiny</a></li>
+ <li><a href="#wiki">Oddílová wiki</a></li>
  <li><a href="#socsite">Sociální sítě</a></li>
  <li><a href="#gdpr">Ochrana osobních údajů (GDPR)</a></li>
 </ul>
@@ -191,7 +192,7 @@ V letošním roce pořádáme 3 závody Jihomoravské ligy a Finále ligy škol 
 - Do konce sezóny 2023 jsme dávali fotky na [Rajče](https://skzabovresky.rajce.idnes.cz/)
 
 ---
-## Discord a emailové skupiny
+## Discord a emailové skupiny <a name="zabiny"></a>
 - informace k pořádání
 - soupisky na štafety
 - diskuze k oddílovém oblečení
@@ -205,6 +206,12 @@ Emailové skupiny slouží pro hromadné rozesílání emailů. Při odeslání 
 V tuto chvíli hlavní komunikační kanál pro interní věci.  
 Zde je prostor pro nezávazné diskuze, fotky a vše ostatní, co nechceme dát na stránky. Navíc velmi snadno umožňuje spustit i videokonferenci (třeba když stavíte trénink a v 11 večer potřebujete poradit s tím, jak správně udělat sudou-lichou)
 Pro pozvánku, pokud ji zatím nemáte, prosím kontaktujte vedení, či správce (Otakar Hirš, Klára Barnatová)
+
+---
+## Oddílová wiki <a name="wiki"></a>
+Wiki je místo, kde máme přehledně uložené všechny důležité informace, návody, materiál a dokumenty. Jednotlivé věci jsou rozdělené do kolekcí podle témat, takže každý snadno najde, co zrovna potřebuje.
+
+Wiki najdete na <a href="https://wiki.zabiny.club" target="_blank">wiki.zabiny.club</a>. K přihlášení slouží Discord účet s ověřeným e-mailem, který je členem oddílového Discord serveru s rolí „člen“ (viz <a href="#zabiny">Discord</a>).
 
 ---
 ## Sociální sítě <a name="socsite"></a>
