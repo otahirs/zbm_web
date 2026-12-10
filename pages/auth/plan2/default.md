@@ -233,6 +233,81 @@ plan:
         friday: {  }
         saturday: {  }
         sunday: {  }
+    '2026-12-14':
+        monday:
+            -
+                group:
+                    - dorost
+                name: Posilovna
+                time: '17:00 a 18:00'
+                place: 'Gymnázium Jaroška, https://mapy.com/s/losesugahu'
+            -
+                group:
+                    - zaci1
+                    - zaci2
+                name: Tělocvična
+                time: '17:00 – 18:30'
+                place: 'hala Rosnička'
+        tuesday:
+            -
+                group:
+                    - dorost
+                name: 'Běžecký trénink'
+                time: '16:30'
+                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+            -
+                group:
+                    - zabicky
+                    - pulci1
+                    - pulci2
+                    - zaci1
+                name: 'Vánoční trénink a motivační přednáška'
+                time: '16:00 – 18:00'
+                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+            -
+                group:
+                    - zaci2
+                    - hobby
+                name: 'Běžecký trénink a motivační přednáška'
+                time: '16:00 – 18:00'
+                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+        wednesday:
+            -
+                group:
+                    - dorost
+                name: Posilovna
+                time: '17:00 a 18:00'
+                place: 'Gymnázium Brno, Třída kpt. Jaroše, https://mapy.com/s/gavukeveka'
+            -
+                group:
+                    - hobby
+                name: 'Online teorie'
+                time: '20:00'
+                place: meet.google.com/rwz-ugkn-kgu
+        thursday:
+            -
+                group:
+                    - dorost
+                name: 'Běžecký trénink (světlo, hladké boty)'
+                time: '16:50'
+                place: Rosnička
+            -
+                group:
+                    - zaci1
+                    - zaci2
+                name: 'Běžecký trénink'
+                time: '16:30 – 18:00'
+                place: Rosnička
+            -
+                group:
+                    - pulci1
+                    - pulci2
+                name: 'Tělocvična Rosnička - speciální :-)'
+                time: '17:00 – 18:30'
+                place: 'Rosnička, sraz 16:50 u vrátnice, čipy s sebou!'
+        friday: {  }
+        saturday: {  }
+        sunday: {  }
 ---
 
 <div class="row justify-content-between"> 
