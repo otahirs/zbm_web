@@ -26,7 +26,7 @@ terrain: 'Moravský kras'
 transport: "MHD na konečnou\r\n* přijeďte v běhacím (hoďte si na to horní vrstvu oblečení)\r\n* autem vám odvezeme věci na převlečení do místa, kde budete končit, sbalte si teplé věci, ať nikdo nepromrzne\r\n* přibalte kartu na případnou dopravu zpět. Ve vlaku z Adamova rozhodně nekoupíte lístek za cash. ;-)"
 accomodation: ''
 food: ''
-note: "Tradiční 🎄[Běh okolo Brna](https://mapy.com/s/dometebome) z Mariánského údolí\r\n\r\nSraz v běžeckém oblečení na konečné busu č. 55 v Mariánském údolím a pak nás čeká trasa, jak velí pradávná tradice. Prvně se vyběhne nad Mariánské údolí, následuje seběh k Pekárně, výběh Novodvorským údolím k Březině (až za konec světa), přes les, kde se letos rozhodovalo o přebornících oddílu k Babicím, pak na výhledy na Alexandrovce, seběh do Adamova a výběh do Útěchova a zpátky k Brnu na Lesnou.\r\nCestou bude nějaké lehké občerstvení a určitě bude možnost si ji někde zkrátit nebo třeba nasednou na vlak z Adamova. \r\nPS: Místo gelů berte s sebou perníčky!\r\n\r\nBus č. 55:\r\nStará Osada: 9:09\r\nDělnický dům: 9:13\r\nJírova: 9:28\r\nMariánské údolí: 9:35"
+note: "Tradiční 🎄[Běh okolo Brna](https://mapy.com/s/lebotazofo) z Mariánského údolí\r\n\r\nSraz v běžeckém oblečení na konečné busu č. 55 v Mariánském údolím a pak nás čeká trasa, jak velí pradávná tradice. Prvně se vyběhne nad Mariánské údolí, následuje seběh k Pekárně, výběh Novodvorským údolím k Březině (až za konec světa), přes les, kde se letos rozhodovalo o přebornících oddílu k Babicím, pak na výhledy na Alexandrovce, seběh do Adamova a výběh do Útěchova a zpátky k Brnu na Lesnou.\r\nCestou bude nějaké lehké občerstvení a určitě bude možnost si ji někde zkrátit nebo třeba nasednou na vlak z Adamova. \r\nPS: Místo gelů berte s sebou perníčky!\r\n\r\nBus č. 55:\r\nStará Osada: 9:09\r\nDělnický dům: 9:13\r\nJírova: 9:28\r\nMariánské údolí: 9:35"
 return: ''
 price: ''
 program: ''
@@ -35,7 +35,7 @@ signups: ''
 gps: '49.20307, 16.71591'
 ---
 
-Tradiční 🎄[Běh okolo Brna](https://mapy.com/s/dometebome) z Mariánského údolí
+Tradiční 🎄[Běh okolo Brna](https://mapy.com/s/lebotazofo) z Mariánského údolí
 
 Sraz v běžeckém oblečení na konečné busu č. 55 v Mariánském údolím a pak nás čeká trasa, jak velí pradávná tradice. Prvně se vyběhne nad Mariánské údolí, následuje seběh k Pekárně, výběh Novodvorským údolím k Březině (až za konec světa), přes les, kde se letos rozhodovalo o přebornících oddílu k Babicím, pak na výhledy na Alexandrovce, seběh do Adamova a výběh do Útěchova a zpátky k Brnu na Lesnou.
 Cestou bude nějaké lehké občerstvení a určitě bude možnost si ji někde zkrátit nebo třeba nasednou na vlak z Adamova. 
