@@ -16,6 +16,23 @@ import:
     time: 1792152605
 transport: 'auty dle přihláškového systému'
 leader: 'Jan Zháňal'
+meetTime: '16:30'
+meetPlace: 'Kampus MUni, https://mapy.com/s/noledakoto'
+link: ''
+eventTypeDescription: ''
+startTime: ''
+map: ''
+terrain: ''
+accomodation: ''
+food: ''
+note: ''
+return: ''
+price: ''
+program: ''
+thingsToTake: ''
+signups: ''
+gps: '49.17231, 16.47692'
 ---
 
+* **sraz**: 16:30 Kampus MUni, https://mapy.com/s/noledakoto
 * **doprava**: auty dle přihláškového systému
