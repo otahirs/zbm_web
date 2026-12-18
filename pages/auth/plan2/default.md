@@ -306,11 +306,13 @@ plan:
         monday:
             -
                 group:
+                    - pulci1
+                    - pulci2
                     - zaci1
                     - zaci2
-                name: Tělocvična
+                name: 'Tělocvična - mohou i Pulci!'
                 time: '17:00 – 18:30'
-                place: 'hala Rosnička'
+                place: 'hala Rosnička,'
         tuesday:
             -
                 group:
@@ -324,16 +326,16 @@ plan:
                     - pulci1
                     - pulci2
                     - zaci1
-                name: 'Mapový trénink + teorie'
-                time: '16:00 – 18:00'
-                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+                name: prázdniny
+                time: '-'
+                place: ''
             -
                 group:
                     - zaci2
                     - hobby
-                name: 'Běžecký trénink + teorie'
-                time: '16:00 – 18:00'
-                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+                name: prázdniny
+                time: '-'
+                place: ''
         wednesday:
             -
                 group:
@@ -346,16 +348,16 @@ plan:
                 group:
                     - zaci1
                     - zaci2
-                name: 'Běžecký trénink'
-                time: '16:30 – 18:00'
-                place: Rosnička
+                name: 'Štědrý den'
+                time: '-'
+                place: ''
             -
                 group:
                     - pulci1
                     - pulci2
-                name: Tělocvična
-                time: '16:00 – 17:00'
-                place: 'ZŠ Sirotkova'
+                name: 'Štědrý den'
+                time: '-'
+                place: ''
         friday: {  }
         saturday: {  }
         sunday: {  }
@@ -374,17 +376,16 @@ plan:
                     - zabicky
                     - pulci1
                     - pulci2
-                    - zaci1
-                name: 'Mapový trénink + teorie'
-                time: '16:00 – 18:00'
-                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+                name: 'prázdniny - procházka, proběhnutí'
+                time: '-'
+                place: ''
             -
                 group:
                     - zaci2
                     - hobby
-                name: 'Běžecký trénink + teorie'
-                time: '16:00 – 18:00'
-                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+                name: 'prázdniny - procházka, proběhnutí'
+                time: '-'
+                place: ''
         wednesday:
             -
                 group:
@@ -397,16 +398,16 @@ plan:
                 group:
                     - zaci1
                     - zaci2
-                name: 'Běžecký trénink'
-                time: '16:30 – 18:00'
-                place: Rosnička
+                name: 'prázdniny - procházka, proběhnutí'
+                time: '-'
+                place: ''
             -
                 group:
                     - pulci1
                     - pulci2
-                name: Tělocvična
-                time: '16:00 – 17:00'
-                place: 'ZŠ Sirotkova'
+                name: 'prázdniny - procházka, proběhnutí'
+                time: '-'
+                place: ''
         friday: {  }
         saturday: {  }
         sunday: {  }
