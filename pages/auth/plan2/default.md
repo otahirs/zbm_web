@@ -319,7 +319,7 @@ plan:
                     - dorost
                 name: 'Běžecký trénink'
                 time: '16:30'
-                place: 'ZŠ náměstí Svornosti 7, https://mapy.com/s/mozefojego'
+                place: 'hala Rosnička, u skladu'
             -
                 group:
                     - zabicky
