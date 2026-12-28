@@ -25,7 +25,7 @@ transport: 'auty (3x9, 1x8)'
 accomodation: "Maringotky tady (20.-27.2.):\r\nhttps://www.ucpa.com/destination/village-sportif/bois-le-roi"
 food: vlastní
 leader: Jenda
-note: '(http://)Terény budou krásné. Návnada [tady](https://www.livelox.com/Viewer/Mass-Start-Longue-Distance-Fontainebleau-La-Salamandre/Violet-Long?classId=1101639&live=false&tab=player)'
+note: 'Terény budou krásné. Návnada [tady](https://www.livelox.com/Viewer/Mass-Start-Longue-Distance-Fontainebleau-La-Salamandre/Violet-Long?classId=1101639&live=false&tab=player)'
 return: 'V neděli do 22:00'
 price: 'bude upřesněna dle ceny ubytování. Rád bych do 10 000 Kč.'
 program: ''
@@ -34,7 +34,7 @@ signups: ''
 gps: '48.48142, 2.712571'
 ---
 
-(http://)Terény budou krásné. Návnada [tady](https://www.livelox.com/Viewer/Mass-Start-Longue-Distance-Fontainebleau-La-Salamandre/Violet-Long?classId=1101639&live=false&tab=player)
+Terény budou krásné. Návnada [tady](https://www.livelox.com/Viewer/Mass-Start-Longue-Distance-Fontainebleau-La-Salamandre/Violet-Long?classId=1101639&live=false&tab=player)
 * **sraz**: 14:00 Kampus MUni
 * **doprava**: auty (3x9, 1x8)
 * **ubytování**: Maringotky tady (20.-27.2.):
