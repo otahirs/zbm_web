@@ -34,6 +34,7 @@ price: ''
 program: ''
 thingsToTake: ''
 signups: ''
+gps: '49.26521, 16.75203'
 ---
 
 **Dopoledne** bude probíhat už tradiční mapový trénink v lese 
